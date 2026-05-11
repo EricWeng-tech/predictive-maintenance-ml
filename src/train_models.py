@@ -234,8 +234,8 @@ def main() -> None:
         lgbm_model.fit(X_train, y_train)
         lgbm_proba = lgbm_model.predict_proba(X_test)[:, 1]
         lgbm_threshold = choose_threshold(y_test, lgbm_proba)
-        results.append(evaluate_model(y_test, lgbm_proba, "LightGBM", lgbm_threshold))
-        curves["LightGBM"] = (y_test, lgbm_proba)
+        results.append(evaluate_model(y_test, lgbm_proba, "LightGBM (experimental)", lgbm_threshold))
+        curves["LightGBM (experimental)"] = (y_test, lgbm_proba)
         plot_feature_importance(
             lgbm_model,
             args.output_dir,
