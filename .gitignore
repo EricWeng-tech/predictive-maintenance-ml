@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data files
+data/*.csv
+data/*.parquet
+data/*.xlsx
+
+# Generated outputs
+outputs/
+logs/
+
+# Archives and course submissions
+*.zip
+*.rar
+*.docx
+R*_HW*
+r*_hw*
